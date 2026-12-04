@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LETTERLOOT — The Word Heist</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="stage">
+
+  <!-- HOW TO PLAY — the cover screen: rules, twist and controls, all on
+       one screen, written big enough to read in a thumbnail. -->
+  <section id="screen-howto" class="screen">
+    <h1 class="logo">LETTER<span>LOOT</span></h1>
+    <p class="tagline">THE WORD HEIST — STEAL WORDS, EMPTY THE VAULT</p>
+    <ol class="rules">
+      <li>THE VAULT HIDES ONE WORD — <b>9 LETTERS</b>.</li>
+      <li>BUILD ANY WORD OF <b>3+ LETTERS</b> FROM THEM AND <b>STEAL IT</b>.</li>
+      <li><b>STOLEN LETTERS ARE GONE FOREVER</b> — THE VAULT SHRINKS, SO SPEND RARE LETTERS WISELY.</li>
+      <li>SCORE = <b>LETTERS × LETTERS</b>: A 5-LETTER WORD STEALS <b>25</b>, A 3-LETTER WORD ONLY <b>9</b>.</li>
+      <li>THE <b class="gold-text">★ GOLD LETTER</b> IS THE VAULT'S RAREST — STEAL A WORD USING IT FOR <b>+5 BONUS</b>.</li>
+      <li>STEAL THE WHOLE VAULT WORD ITSELF: <b>JACKPOT 81!</b></li>
+      <li>REACH THE <b>TARGET SCORE</b> BEFORE NO WORD FITS ANY MORE — <b>VAULT CRACKED!</b></li>
+    </ol>
+    <p class="example">EXAMPLE: FROM <b>BUTTERFLY</b> — STEAL <b>BUTTER</b> (+41 WITH THE GOLD B)… AND THE B, U, T, T, E, R ARE GONE FOR GOOD.</p>
+    <p class="controls">CONTROLS: CLICK LETTERS OR TYPE · <b>ENTER</b> = STEAL · <b>BACKSPACE</b> = PUT ONE BACK</p>
+    <button id="play-button" class="big-button" type="button">▶ START THE HEIST</button>
+  </section>
+
+  <!-- PLAY — one vault, one shrinking rack, one target. -->
+  <section id="screen-play" class="screen" hidden>
+    <p class="vault-label">THE VAULT WORD IS</p>
+    <h2 id="vault-word" class="vault-word">BUTTERFLY</h2>
+    <p id="score-line" class="score-line">SCORE 0 / 45</p>
+    <div class="progress"><div id="progress-fill" class="progress-fill"></div></div>
+    <p id="feedback" class="feedback feedback-idle">BUILD A WORD FROM THE VAULT LETTERS</p>
+    <p class="row-label">LETTERS LEFT IN THE VAULT — ★ = GOLD LETTER (+5)</p>
+    <div id="pool-row" class="tile-row"></div>
+    <p class="row-label">YOUR WORD</p>
+    <div id="tray-row" class="tile-row tray-row"></div>
+    <div class="button-row">
+      <button id="steal-button" class="big-button" type="button">STEAL IT!</button>
+      <button id="return-button" class="side-button" type="button">RETURN ALL</button>
+      <button id="shuffle-button" class="side-button" type="button">SHUFFLE</button>
+    </div>
+    <p class="row-label">ALREADY STOLEN</p>
+    <ul id="stolen-list" class="stolen-list"></ul>
+  </section>
+
+  <!-- END — verdict, stars, and the haul. -->
+  <section id="screen-end" class="screen" hidden>
+    <h2 id="end-title" class="end-title end-win">VAULT CRACKED!</h2>
+    <p id="end-stars" class="end-stars">★★★</p>
+    <p id="end-score" class="score-line">FINAL SCORE 45 — TARGET 45</p>
+    <p class="row-label">YOUR HAUL</p>
+    <ul id="end-haul" class="stolen-list"></ul>
+    <div class="button-row">
+      <button id="again-button" class="big-button" type="button">PLAY AGAIN</button>
+      <button id="next-button" class="side-button" type="button">NEXT VAULT ▶</button>
+    </div>
+  </section>
+
+</main>
+<script type="module" src="src/letter-loot-game.js"></script>
+</body>
+</html>
