@@ -1,5 +1,9 @@
 # LETTERLOOT — The Word Heist
 
+![make.fun bounty](https://make.fun/badge/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01.svg)
+![rank](https://make.fun/badge/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01/0xAsrul/bot-word-game-v2/rank.svg)
+![reward](https://make.fun/badge/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01/0xAsrul/bot-word-game-v2/reward.svg)
+
 A word game with a shrinking vault, built for the make.fun bounty
 [Build a Word Game People Want to Play](https://make.fun/bounty/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01).
 
